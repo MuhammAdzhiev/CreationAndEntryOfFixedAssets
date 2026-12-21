@@ -36,9 +36,12 @@
 							<Title formatted="true">
 								<v8:item>
 									<v8:lang>ru</v8:lang>
-									<v8:content>&lt;fontsize 12&gt;&lt;b&gt;&lt;bgcolorstyle -23&gt;&lt;colorstyle -16&gt;Excel таблица должна состоять из следующих столбцов в указанном порядке:&lt;/&gt;&lt;/&gt;&lt;/&gt;&lt;/&gt;
-
-&lt;fontsize 8&gt;Основное средство &lt;/&gt;&lt;fontsize 8&gt;&lt;b&gt;| &lt;/&gt;&lt;/&gt;&lt;fontsize 8&gt;Инвентарный номер &lt;/&gt;&lt;fontsize 8&gt;&lt;b&gt;| &lt;/&gt;&lt;/&gt;&lt;fontsize 8&gt;Количество &lt;/&gt;&lt;fontsize 8&gt;&lt;b&gt;| &lt;/&gt;&lt;/&gt;&lt;fontsize 8&gt;Балансовая стоимость &lt;/&gt;&lt;fontsize 8&gt;&lt;b&gt;| &lt;/&gt;&lt;/&gt;&lt;fontsize 8&gt;Амортизация &lt;/&gt;&lt;fontsize 8&gt;&lt;b&gt;| &lt;/&gt;&lt;/&gt;&lt;fontsize 8&gt;Остаточная стоимость&lt;/&gt;&lt;fontsize 8&gt; | Счет учета | ЦМО | Дата принятия к учету | Дата ввода в эксплуатацию&lt;/&gt;</v8:content>
+									<v8:content>&lt;fontsize 12&gt;&lt;b&gt;Столбцы Excel в порядке загрузки&lt;/&gt;&lt;/&gt;
+&lt;fontsize 9&gt;A–F   Основное средство | Инвентарный номер | Количество | Балансовая стоимость | Амортизация | Обесценение&lt;/&gt;
+&lt;fontsize 9&gt;G   Код КФО (1–7) | H   Счет учета без КФО (например, 101.36) | I   ЦМО | J   Дата принятия к учету | K   Дата ввода в эксплуатацию&lt;/&gt;
+&lt;fontsize 9&gt;&lt;b&gt;L   Код по ОКОФ&lt;/&gt;   Укажите код как в классификаторе 1С.&lt;/&gt;
+&lt;fontsize 9&gt;&lt;b&gt;M   Амортизационная группа&lt;/&gt;   Выберите из списка или укажите номер от 1 до 10 либо «Отдельная группа».&lt;/&gt;
+&lt;fontsize 9&gt;Данные начинаются со строки 2. Столбцы L и M необязательны и используются только при создании ОС.&lt;/&gt;</v8:content>
 								</v8:item>
 							</Title>
 							<VerticalAlign>Center</VerticalAlign>
